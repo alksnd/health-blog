@@ -1,0 +1,67 @@
+uploads = []
+
+[[generated]]
+id = "_xJmjdz5fXmPRRS8kNw4d"
+uri = "file://artifacts/health-blog/src/assets/images/hero.png"
+type = "image"
+title = "Wellness studio hero background"
+
+[[generated]]
+id = "tSBBTTPgABveJDOxGWvxR"
+uri = "file://artifacts/health-blog/src/assets/images/post-1.png"
+type = "image"
+title = "Nutrition for Women"
+
+[[generated]]
+id = "aPdw-hsL6qziulFbiHLXW"
+uri = "file://artifacts/health-blog/src/assets/images/post-2.png"
+type = "image"
+title = "Weight Loss Strategies"
+
+[[generated]]
+id = "ut85j_fRw2-DJF9kOPvtQ"
+uri = "file://artifacts/health-blog/src/assets/images/post-3.png"
+type = "image"
+title = "The Saturday Trap"
+
+[[generated]]
+id = "cXE7xEC5kBfjEvjD30aTj"
+uri = "file://artifacts/health-blog/src/assets/images/post-4.png"
+type = "image"
+title = "Right Diet Plan"
+
+[[generated]]
+id = "g_Qo9VX619hkgjiZXa3Nm"
+uri = "file://artifacts/health-blog/src/assets/images/post-5.png"
+type = "image"
+title = "Carob Benefits"
+
+[[generated]]
+id = "MC7OatzEIwPgU4cDsIBkQ"
+uri = "file://artifacts/health-blog/src/assets/images/post-6.png"
+type = "image"
+title = "Fitness Habits Beginners"
+
+[[generated]]
+id = "C6cw2adPTx2hOZ0WTa3EI"
+uri = "file://artifacts/health-blog/src/assets/images/post-7.png"
+type = "image"
+title = "Healthy Diet Beginners"
+
+[[generated]]
+id = "_DpZHf1PyaMo49mZ0MeiO"
+uri = "file://artifacts/health-blog/src/assets/images/post-8.png"
+type = "image"
+title = "Foods That Burn Fat"
+
+[[generated]]
+id = "Rll3lwK9q0A3XfPDXda9Y"
+uri = "file://artifacts/health-blog/src/assets/images/post-9.png"
+type = "image"
+title = "What is Strict Diet"
+
+[[outputs]]
+id = "pR6bo-AiEpjjxyuaw6T9R"
+uri = "file://artifacts/health-blog/src/assets/images/post-10.jpg"
+type = "image"
+title = "Calm meditation or yoga pose, serene environment, green nature background, soft natural light"
